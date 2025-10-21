@@ -1,0 +1,118 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<BloodDonationSystem.Models.Recipient>
+@{
+    ViewData["Title"] = "Recipients";
+}
+
+<div class="row mb-3">
+    <div class="col-md-6">
+        <h2><i class="fas fa-hospital-user"></i> Recipients</h2>
+    </div>
+    <div class="col-md-6 text-end">
+        <a asp-action="Create" class="btn btn-primary">
+            <i class="fas fa-plus"></i> Register New Recipient
+        </a>
+    </div>
+</div>
+
+<!-- Search and Filter Form -->
+<div class="card mb-3">
+    <div class="card-body">
+        <form asp-action="Index" method="get">
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <input type="text" name="searchString" value="@ViewData["CurrentFilter"]" class="form-control" placeholder="Search by name, email, hospital..." />
+                </div>
+                <div class="col-md-3">
+                    <select name="bloodGroup" class="form-select">
+                        <option value="">All Blood Groups</option>
+                        @foreach (var bloodGroup in Enum.GetValues(typeof(BloodDonationSystem.Models.BloodGroup)))
+                        {
+                            <option value="@bloodGroup" selected="@(ViewData["CurrentBloodGroup"]?.ToString() == bloodGroup.ToString())">@bloodGroup</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <select name="sortOrder" class="form-select">
+                        <option value="">Sort by Name (A-Z)</option>
+                        <option value="name_desc">Sort by Name (Z-A)</option>
+                        <option value="Date">Registration Date (Oldest)</option>
+                        <option value="date_desc">Registration Date (Newest)</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fas fa-search"></i> Filter
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Recipients Table -->
+@if (Model.Any())
+{
+    <div class="card shadow">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Name</th>
+                            <th>Blood Group</th>
+                            <th>Contact</th>
+                            <th>Hospital</th>
+                            <th>Ward/Room</th>
+                            <th>Total Requests</th>
+                            <th>Registration Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var recipient in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <strong>@recipient.FullName</strong><br />
+                                    <small class="text-muted">@recipient.Email</small>
+                                </td>
+                                <td><span class="badge bg-danger fs-6">@recipient.BloodGroup</span></td>
+                                <td>@recipient.PhoneNumber</td>
+                                <td>@recipient.HospitalName</td>
+                                <td>@recipient.WardNumber</td>
+                                <td>
+                                    <span class="badge bg-info">@(recipient.BloodRequests?.Count ?? 0)</span>
+                                </td>
+                                <td>@recipient.RegistrationDate.ToString("MMM dd, yyyy")</td>
+                                <td>
+                                    <div class="btn-group" role="group">
+                                        <a asp-action="Details" asp-route-id="@recipient.RecipientId" class="btn btn-sm btn-info" title="View Details">
+                                            <i class="fas fa-eye"></i>
+                                        </a>
+                                        <a asp-action="Edit" asp-route-id="@recipient.RecipientId" class="btn btn-sm btn-warning" title="Edit">
+                                            <i class="fas fa-edit"></i>
+                                        </a>
+                                        <a asp-action="Delete" asp-route-id="@recipient.RecipientId" class="btn btn-sm btn-danger" title="Delete">
+                                            <i class="fas fa-trash"></i>
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="alert alert-info">
+        <i class="fas fa-info-circle"></i> No recipients found. <a asp-action="Create">Register a new recipient</a>
+    </div>
+}

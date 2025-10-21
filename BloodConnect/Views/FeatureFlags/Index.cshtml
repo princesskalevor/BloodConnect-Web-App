@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<Blood.Models.FeatureFlag>
+
+@{
+    ViewData["Title"] = "Feature Flags";
+}
+
+<h2>Feature Flags</h2>
+
+<p>
+    <a asp-action="Edit">Edit Feature Flags</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Feature</th>
+            <th>Enabled</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.FeatureName</td>
+                <td>@item.IsEnabled</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+
+
+

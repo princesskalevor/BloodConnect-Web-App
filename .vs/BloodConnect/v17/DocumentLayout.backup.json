@@ -1,0 +1,610 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\bloodrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\bloodrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\featureflagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\featureflagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\donorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\donationcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\donationcontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\bloodrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\bloodrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\blooddonation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\blooddonation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\bloodconnect.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\bloodconnect.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\recipients\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\recipients\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\recipients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\recipients\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\recipients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\recipients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\recipients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\recipients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\recipientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\recipientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\donor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\donor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\donor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\donor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\donor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\donor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\donor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\donor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\viewmodel\\donorstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\viewmodel\\donorstatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\services\\imatchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\services\\imatchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\donor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\donor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\services\\matchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\services\\matchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\receipient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\receipient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\models\\bloodinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\models\\bloodinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\featureflags\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\featureflags\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\views\\featureflags\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\views\\featureflags\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|c:\\users\\lenovo\\source\\repos\\bloodconnect\\bloodconnect\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9DF94A54-689E-470D-A950-A78030CE5D2A}|BloodConnect\\BloodConnect.csproj|solutionrelative:bloodconnect\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BloodRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\BloodRequestController.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\BloodRequestController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\BloodRequestController.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\BloodRequestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T18:33:32.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DonationContoller.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\DonationContoller.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\DonationContoller.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\DonationContoller.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\DonationContoller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:21:49.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DonorController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\DonorController.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\DonorController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\DonorController.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\DonorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:10:55.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeatureFlagController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\FeatureFlagController.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\FeatureFlagController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\FeatureFlagController.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\FeatureFlagController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:08:51.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:20:22.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BloodRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\BloodRequest.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\BloodRequest.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\BloodRequest.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\BloodRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:12:30.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BloodDonation.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\BloodDonation.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\BloodDonation.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\BloodDonation.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\BloodDonation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:07:53.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BloodConnect.csproj",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\BloodConnect.csproj",
+              "RelativeDocumentMoniker": "BloodConnect\\BloodConnect.csproj",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\BloodConnect.csproj",
+              "RelativeToolTip": "BloodConnect\\BloodConnect.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T12:23:56.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Details.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Recipients\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Details.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Recipients\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:52:27.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Recipients\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Edit.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Recipients\\Edit.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAUwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:48:20.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Create.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Recipients\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Create.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Recipients\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:47:16.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Recipients\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Recipients\\Index.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Recipients\\Index.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAUwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T19:46:04.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\InventoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:13:22.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RecipientController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\RecipientController.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Controllers\\RecipientController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Controllers\\RecipientController.cs",
+              "RelativeToolTip": "BloodConnect\\Controllers\\RecipientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T14:23:32.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Create.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Donor\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Create.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Donor\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:03:26.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DonorStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\ViewModel\\DonorStatistics.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\ViewModel\\DonorStatistics.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\ViewModel\\DonorStatistics.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\ViewModel\\DonorStatistics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:19:53.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Donor\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Edit.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Donor\\Edit.cshtml",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAAwMsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:04:44.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Donor\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Delete.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Donor\\Delete.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:25:47.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\appsettings.json",
+              "RelativeDocumentMoniker": "BloodConnect\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\appsettings.json",
+              "RelativeToolTip": "BloodConnect\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T12:28:26.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\Donor.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\Donor.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\Donor.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\Donor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:04:01.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Details.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Donor\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Details.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Donor\\Details.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:04:09.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IMatchingService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Services\\IMatchingService.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Services\\IMatchingService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Services\\IMatchingService.cs",
+              "RelativeToolTip": "BloodConnect\\Services\\IMatchingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:27:16.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Services\\EmailService.cs",
+              "RelativeToolTip": "BloodConnect\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:25:03.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Donor\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Donor\\Index.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Donor\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:02:36.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAAKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:01:17.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T18:00:53.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwFoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T17:59:04.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MatchingService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Services\\MatchingService.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Services\\MatchingService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Services\\MatchingService.cs",
+              "RelativeToolTip": "BloodConnect\\Services\\MatchingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:28:51.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:15:16.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Receipient.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\Receipient.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\Receipient.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\Receipient.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\Receipient.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:05:53.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BloodInventory.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\BloodInventory.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Models\\BloodInventory.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Models\\BloodInventory.cs",
+              "RelativeToolTip": "BloodConnect\\Models\\BloodInventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:10:44.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\FeatureFlags\\Index.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\FeatureFlags\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\FeatureFlags\\Index.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\FeatureFlags\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T14:41:17.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\FeatureFlags\\Index1.cshtml",
+              "RelativeDocumentMoniker": "BloodConnect\\Views\\FeatureFlags\\Index1.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Views\\FeatureFlags\\Index1.cshtml",
+              "RelativeToolTip": "BloodConnect\\Views\\FeatureFlags\\Index1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T14:46:59.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Program.cs",
+              "RelativeDocumentMoniker": "BloodConnect\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Program.cs",
+              "RelativeToolTip": "BloodConnect\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T22:12:32.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BloodConnect\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\BloodConnect\\BloodConnect\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BloodConnect\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T18:56:27.604Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

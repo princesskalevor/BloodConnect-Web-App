@@ -1,0 +1,164 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <h1 class="display-4">
+            <i class="fas fa-heartbeat text-danger"></i> BloodConnect Dashboard
+        </h1>
+        <p class="lead">Manage blood donations and save lives</p>
+        <hr />
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-users"></i> Total Donors</h5>
+                <h2 class="card-text">@ViewBag.TotalDonors</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-hand-holding-heart"></i> Total Donations</h5>
+                <h2 class="card-text">@ViewBag.TotalDonations</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-user-injured"></i> Pending Recipients</h5>
+                <h2 class="card-text">@ViewBag.PendingRecipients</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info mb-3">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-warehouse"></i> Blood Types</h5>
+                <h2 class="card-text">@ViewBag.InventorySummary.Count</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <h5><i class="fas fa-tint"></i> Blood Inventory Summary</h5>
+            </div>
+            <div class="card-body">
+                @if (ViewBag.InventorySummary != null && ViewBag.InventorySummary.Count > 0)
+                {
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Blood Type</th>
+                                <th>Total Quantity (units)</th>
+                                <th>Units Available</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in ViewBag.InventorySummary)
+                            {
+                                <tr>
+                                    <td><span class="badge bg-danger">@item.BloodType</span></td>
+                                    <td>@item.TotalQuantity</td>
+                                    <td>@item.UnitsCount</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <p class="text-muted">No blood inventory available.</p>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5><i class="fas fa-history"></i> Recent Donations</h5>
+            </div>
+            <div class="card-body">
+                @if (ViewBag.RecentDonations != null && ViewBag.RecentDonations.Count > 0)
+                {
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>Donor</th>
+                                <th>Blood Type</th>
+                                <th>Quantity</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var donation in ViewBag.RecentDonations)
+                            {
+                                <tr>
+                                    <td>@donation.Donor.Name</td>
+                                    <td><span class="badge bg-danger">@donation.BloodType</span></td>
+                                    <td>@donation.Quantity units</td>
+                                    <td>@donation.DonationDate.ToString("MMM dd, yyyy")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <p class="text-muted">No recent donations.</p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (ViewBag.ExpiringSoon != null && ViewBag.ExpiringSoon.Count > 0)
+{
+    <div class="row mt-4">
+        <div class="col-md-12">
+            <div class="card border-warning">
+                <div class="card-header bg-warning text-dark">
+                    <h5><i class="fas fa-exclamation-triangle"></i> Blood Units Expiring Soon (Within 7 Days)</h5>
+                </div>
+                <div class="card-body">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Blood Type</th>
+                                <th>Quantity</th>
+                                <th>Expiration Date</th>
+                                <th>Days Remaining</th>
+                                <th>Storage Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var unit in ViewBag.ExpiringSoon)
+                            {
+                                <tr class="@(unit.DaysUntilExpiration <= 3 ? "table-danger" : "table-warning")">
+                                    <td><span class="badge bg-danger">@unit.BloodType</span></td>
+                                    <td>@unit.Quantity units</td>
+                                    <td>@unit.ExpirationDate.ToString("MMM dd, yyyy")</td>
+                                    <td>
+                                        <strong>@unit.DaysUntilExpiration days</strong>
+                                    </td>
+                                    <td>@unit.StorageLocation</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+}

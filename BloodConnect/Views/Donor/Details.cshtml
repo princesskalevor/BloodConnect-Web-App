@@ -1,0 +1,68 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model BloodConnect.Models.Donor
+
+@{
+    ViewData["Title"] = "Donor Details";
+}
+
+<h1><i class="fas fa-user text-primary"></i> Donor Details</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-8">
+        <dl class="row">
+            <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Name)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(model => model.Name)</dd>
+
+            <dt class="col-sm-4">@Html.DisplayNameFor(model => model.ContactInfo)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(model => model.ContactInfo)</dd>
+
+            <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Email)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(model => model.Email)</dd>
+
+            <dt class="col-sm-4">@Html.DisplayNameFor(model => model.MedicalHistory)</dt>
+            <dd class="col-sm-8">@Html.DisplayFor(model => model.MedicalHistory)</dd>
+        </dl>
+
+        <h3 class="mt-4">Donation History</h3>
+        @if (Model.BloodDonations != null && Model.BloodDonations.Any())
+        {
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Blood Type</th>
+                        <th>Quantity</th>
+                        <th>Donation Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var donation in Model.BloodDonations)
+                    {
+                        <tr>
+                            <td><span class="badge bg-danger">@donation.BloodType</span></td>
+                            <td>@donation.Quantity units</td>
+                            <td>@donation.DonationDate.ToString("MMM dd, yyyy")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+        else
+        {
+            <p class="text-muted">No donation history available.</p>
+        }
+
+        <div class="mt-3">
+            <a asp-action="Edit" asp-route-id="@Model.DonorID" class="btn btn-warning">
+                <i class="fas fa-edit"></i> Edit
+            </a>
+            <a asp-action="Index" class="btn btn-secondary">
+                <i class="fas fa-arrow-left"></i> Back to List
+            </a>
+        </div>
+    </div>
+</div>
